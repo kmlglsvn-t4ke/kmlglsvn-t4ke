@@ -1,4 +1,7 @@
-<img src="banner.jpg" alt="A lone knight with a red plume crosses dunes of star dust toward a distant castle" width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="banner.jpg">
+  <img src="banner.webp" alt="A lone knight with a red plume crosses dunes of star dust toward a distant castle" width="100%">
+</picture>
 
 ### Hi, I'm t4ke
 
