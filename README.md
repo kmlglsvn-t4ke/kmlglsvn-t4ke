@@ -7,7 +7,7 @@
 
 SAP Basis and pixel games, sometimes in the same project.
 
-**Basis Şövalyesi** ("Basis Knight") is my pixel art RPG that teaches real SAP Basis knowledge. You solve the villagers' problems, rise from apprentice to head knight, and meet each question again after 1, 3, 7, 21 and 60 days so it sticks. The game is in Turkish, built with Godot and C#, and still in development.
+**Basis Şövalyesi** ("Basis Knight") is my pixel art RPG that teaches real SAP Basis knowledge. You solve the villagers' problems, rise from apprentice to head knight, and meet each question again after 1, 3, 7, 21 and 60 days so it sticks. The game is in Turkish and still in development.
 
 **[See the game in motion](https://kmlglsvn-t4ke.github.io/basis-sovalyesi/)**
 
