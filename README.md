@@ -8,4 +8,3 @@ SAP Basis and pixel games, sometimes in the same project.
 
 <img src="basis-sovalyesi-village.png" alt="The village square of Basis Şövalyesi on a snowy evening, with a lit New Year tree" width="100%">
 
-<sub>Profile photo: artwork by <a href="https://x.com/doganuraldesign">Doğan Ural</a>.</sub>
